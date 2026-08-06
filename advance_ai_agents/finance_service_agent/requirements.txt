@@ -1,4 +1,4 @@
-agno==1.1.1
+agno==2.3.24
 annotated-types==0.7.0
 anyio==4.8.0
 beautifulsoup4==4.13.3
@@ -43,7 +43,7 @@ peewee==3.17.9
 pendulum==3.0.0
 platformdirs==4.3.6
 primp==0.12.1
-pyasn1==0.6.1
+pyasn1==0.6.3
 pyasn1_modules==0.4.1
 pydantic==2.10.6
 pydantic-settings==2.7.1
@@ -51,11 +51,11 @@ pydantic_core==2.27.2
 Pygments==2.19.1
 python-dateutil==2.9.0.post0
 python-dotenv==1.0.1
-python-multipart==0.0.20
+python-multipart==0.0.26
 pytz==2025.1
 PyYAML==6.0.2
 redis==5.2.1
-requests==2.32.3
+requests==2.33.0
 rich==13.9.4
 rich-toolkit==0.13.2
 rsa==4.9
